@@ -1,44 +1,52 @@
 metadata:
-  last_updated: '2026-11-11'
+  last_updated: '2026-11-30'
 papers:
   G7oDoOcAAAAJ:4DMP91E08xMC:
-    citations: 3
+    citations: 5
     title: 'Trusted Credentials, Untrusted Behavior: Benchmarking LLM-Agent Security in High-Performance Computing'
     year: '2026'
   G7oDoOcAAAAJ:4TOpqqG69KYC:
     citations: 3
     title: 'JobViewer: Graph-based visualization for monitoring high-performance computing system'
     year: '2022'
+  G7oDoOcAAAAJ:9ZlFYXVOiuMC:
+    citations: 0
+    title: 'INSIGHT-HPC: An Interpretable System Intelligence for Global HPC Telemetry'
+    year: '2026'
   G7oDoOcAAAAJ:9yKSN-GCB0IC:
     citations: 6
     title: 'Radarviewer: Visualizing the dynamics of multivariate data'
     year: '2020'
   G7oDoOcAAAAJ:KlAtU1dfN6UC:
-    citations: 66
+    citations: 72
     title: 'Tokenpowerbench: Benchmarking the power consumption of llm inference'
     year: '2026'
   G7oDoOcAAAAJ:M3ejUd6NZC8C:
     citations: 0
     title: 'Spiro: Order-Preserving Visualization in High Performance Computing Monitoring'
     year: '2023'
+  G7oDoOcAAAAJ:QIV2ME_5wuYC:
+    citations: 0
+    title: 'Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents'
+    year: '2026'
   G7oDoOcAAAAJ:Se3iqnhoufwC:
-    citations: 8
+    citations: 9
     title: Job scheduling in high performance computing systems with disaggregated memory resources
     year: '2024'
   G7oDoOcAAAAJ:UeHWp8X0CEIC:
-    citations: 5
+    citations: 6
     title: 'HAM: hotspot-aware manager for improving communications with 3D-stacked memory'
     year: '2021'
   G7oDoOcAAAAJ:UebtZRa9Y70C:
-    citations: 21
+    citations: 22
     title: Workload failure prediction for data centers
     year: '2023'
   G7oDoOcAAAAJ:W7OEmFMy1HYC:
-    citations: 74
+    citations: 76
     title: 'Analyzing Resource Utilization in an HPC System: A Case Study of NERSC Perlmutter'
     year: '2023'
   G7oDoOcAAAAJ:YsMSGLbcyi4C:
-    citations: 3
+    citations: 5
     title: 'Arcode: Hpc application recognition through image-encoded monitoring data'
     year: '2023'
   G7oDoOcAAAAJ:Zph67rFs4hoC:
@@ -46,7 +54,7 @@ papers:
     title: Effective Management of Time Series Data
     year: '2023'
   G7oDoOcAAAAJ:aqlVkmm33-oC:
-    citations: 3
+    citations: 6
     title: 'From Tensor Buffer to Distributed Memory Hierarchy: A Survey of KV Cache Management for LLM Serving'
     year: '2026'
   G7oDoOcAAAAJ:d1gkVwhDpl0C:
@@ -54,11 +62,15 @@ papers:
     title: 'Mtsad: Multivariate time series abnormality detection and visualization'
     year: '2019'
   G7oDoOcAAAAJ:hqOjcs7Dif8C:
-    citations: 1
+    citations: 2
     title: Towards Cycle-accurate Simulation of xBGAS.
     year: '2024'
+  G7oDoOcAAAAJ:mVmsd5A6BfQC:
+    citations: 1
+    title: 'OCEAN: Open-Source CXL Emulation for Hyperscale Architecture and Networking'
+    year: '2026'
   G7oDoOcAAAAJ:qjMakFHDy7sC:
-    citations: 38
+    citations: 39
     title: 'Monster: an out-of-the-box monitoring tool for high performance computing systems'
     year: '2020'
   G7oDoOcAAAAJ:qxL8FJ1GzNcC:
@@ -66,11 +78,11 @@ papers:
     title: 'Power-Centric Observability for HPC Systems: Design, Deployment, and Evaluation on REPACSS'
     year: '2026'
   G7oDoOcAAAAJ:u-x6o8ySG0sC:
-    citations: 11
+    citations: 13
     title: 'Mac: Memory access coalescer for 3d-stacked memory'
     year: '2019'
   G7oDoOcAAAAJ:u5HHmVD_uO8C:
-    citations: 29
+    citations: 30
     title: 'PIMS: A lightweight processing-in-memory accelerator for stencil computations'
     year: '2019'
   G7oDoOcAAAAJ:zYLM7Y9cAGgC:
