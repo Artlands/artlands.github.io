@@ -24,3 +24,6 @@ github_tools:
   - repo: Artlands/sibdocks
     description: A per-display dock for macOS multi-monitor setups.
     language: Swift
+  - repo: Artlands/Typeitdown
+    description: A native macOS Markdown editor with a mechanical typing feel.
+    language: TypeScript
