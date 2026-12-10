@@ -142,8 +142,6 @@ My research focuses on high-performance computing (HPC) and AI infrastructure, w
 {: .cv-sub}
 
 - Ziqing Guo, **Jie Li**, Ziwen Pan, and Yong Chen. "NNQA: Neural-Native Quantum Arithmetic for End-to-End Polynomial Synthesis." Submitted to AAAI-27.
-- Tongyang Wang, **Jie Li**, Chenxu Niu, and Yong Chen. "ECHO: Online Control of CPU Frequency for Energy-Efficient High-Performance Computing."
-- Batuhan Sencer, Chenxu Niu, **Jie Li**, and Yong Chen. "Slimming Models, Saving Watts: Understanding and Modeling the Impact of Knowledge Distillation on GPU Clusters."
 
 ## TEACHING
 
