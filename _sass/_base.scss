@@ -797,6 +797,13 @@ html[data-theme="dark"] .cv-md {
       hyphens: auto;
     }
 
+    // Bootstrap's print CSS asks for 3 orphan lines, which pushed the first
+    // section under Figure 1 to page 2 and left a large gap; 2 is enough.
+    > p {
+      orphans: 2;
+      widows: 2;
+    }
+
     // Small figure labels stay sans-serif for legibility.
     .roadmap {
       font-family: "Roboto", sans-serif;
