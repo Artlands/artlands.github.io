@@ -210,7 +210,7 @@ My research focuses on high-performance computing (HPC) and AI infrastructure, w
 
 - Program committee: NeurIPS 2026; AAAI 2026.
 - Conference reviewer: IEEE ISCAS 2026; IEEE BigData 2022, 2023, 2025; IEEE/ACM CCGrid 2024.
-- Journal reviewer: IEEE Computer Architecture Letters (2025); The Journal of Supercomputing (2023).
+- Journal reviewer: IEEE Computer Architecture Letters; The Journal of Supercomputing; Journal of Parallel and Distributed Computing; Parallel Computing.
 - Conference sub-reviewer: IEEE IPDPS 2023, 2027; IEEE ICDCS 2022; ACM/IEEE SC 2022; International Parallel Data Systems Workshop (PDSW) 2022; IEEE Smart Data Services 2020.
 - Student volunteer: ACM/IEEE SC'21, St. Louis, MO; ACM/IEEE SC'19, Denver, CO.
 

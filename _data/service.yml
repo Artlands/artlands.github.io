@@ -17,7 +17,7 @@ professional_service:
   - label: Conference reviewer
     items: [IEEE ISCAS 2026, "IEEE BigData 2022, 2023, 2025", IEEE/ACM CCGrid 2024]
   - label: Journal reviewer
-    items: [IEEE Computer Architecture Letters (2025), The Journal of Supercomputing (2023)]
+    items: [IEEE Computer Architecture Letters, The Journal of Supercomputing, Journal of Parallel and Distributed Computing, Parallel Computing]
   - label: Conference sub-reviewer
     items:
       ["IEEE IPDPS 2023, 2027", IEEE ICDCS 2022, ACM/IEEE SC 2022, International Parallel Data Systems Workshop (PDSW) 2022, IEEE Smart Data Services 2020]
